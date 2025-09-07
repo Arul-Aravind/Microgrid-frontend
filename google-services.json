@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "545093444743",
+    "firebase_url": "https://iottest-405b9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "iottest-405b9",
+    "storage_bucket": "iottest-405b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545093444743:android:bb73fca6eac67cf0f68422",
+        "android_client_info": {
+          "package_name": "com.microgriddashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAice26JLMcWmOizna9TFl-Yj4UM7Do_u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
